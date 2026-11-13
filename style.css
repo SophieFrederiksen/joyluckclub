@@ -1,0 +1,20 @@
+body{
+background-color:#f7eaa6;
+font-family: kaushan script;
+text-align: center;
+color:#A10505;
+}
+.card{
+text-align: center;
+color:#A10505;
+border: 4px solid #A10505;
+padding: 10px;
+margin: 20px;
+}
+.spaced-image{
+padding: 30px;
+border: 10px solid #A10505;
+border-radius: 30px;
+
+margin-top: 20px;
+}

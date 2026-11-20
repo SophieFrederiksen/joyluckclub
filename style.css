@@ -41,13 +41,13 @@ margin-top: 20px;
     background-color: transparent ;
 }
 
-/* Change the active page button */
+
 .navbar .nav-link.active {
     background-color: #A10505 ;
     color: #f7eaa6 ;
 }
 
-/* Change button color when hovering */
+
 .navbar .nav-link:hover {
     background-color: #f7eaa6 ;
     color: #A10505 ;

@@ -11,6 +11,13 @@ border: 4px solid #A10505;
 padding: 10px;
 margin: 100px;
 }
+
+#teal{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:aqua;
+    text-align: center;
+}
 .spaced-image{
 padding: 30px;
 border: 10px solid #A10505;
